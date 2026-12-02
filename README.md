@@ -8,7 +8,7 @@ Rules in brief: [RULES.md](RULES.md). Official rules: [AI Robot Football Rules.p
 
 ## Day 1: round robin (all 12 teams)
 
-Round robin, 12 teams: every team plays every other team once = 66 matches. One field. Each slot = 3 min setup + 5 min match = 8 min. Start 09:00, lunch break 12:00 - 13:00, finish 18:52. Each team plays 11 matches. No team plays in two consecutive slots (at least one slot of rest between its matches). Side (Team A / Team B) is not balanced. Top 6 teams advance to Day 2.
+Round robin, 12 teams: every team plays every other team once = 66 matches. One field. Each slot = 3 min setup + 5 min match = 8 min. Start 09:00, lunch break 12:00 - 13:00, finish 18:52. Each team plays 11 matches. No team plays in two consecutive slots (at least one slot of rest between its matches). Side (Team A / Team B) is not balanced. Top 8 teams advance to Day 2.
 
 | Slot | Setup (3 min) | Match (5 min) | Team A | Team B |
 |------|---------------|---------------|--------|--------|
@@ -84,78 +84,103 @@ Round robin, 12 teams: every team plays every other team once = 66 matches. One 
 
 ### Day 1 ranking
 
-Win = 3 points, loss = 0 (a draw goes to a penalty shootout, so every match has a winner). Rank by points. Ties broken by head-to-head result, then goal difference, then goals scored.
+Win = 3 points, draw = 1 point, loss = 0. Rank by points. Ties broken by head-to-head result, then goal difference, then goals scored.
 
-## Day 2: group stage and final (top 6 teams)
+## Day 2: group stage and knockout (top 8 teams)
 
-Top 6 teams from Day 1 are seeded by Day 1 rank and split into 2 groups of 3 (snake seeding so groups are even):
+Top 8 teams from Day 1 are seeded by Day 1 rank and split into 2 groups of 4 (snake seeding so groups are even):
 
 | Group A | Group B |
 |---------|---------|
 | Rank 1 | Rank 2 |
 | Rank 4 | Rank 3 |
 | Rank 5 | Rank 6 |
+| Rank 8 | Rank 7 |
 
-- Each group plays round robin: 3 matches per group, each team plays 2.
-- Group winner (same points and tie-break as Day 1) goes to the final.
-- Same slot format as Day 1: 3 min setup + 5 min match = 8 min. Start 09:00, finish 09:56. No lunch break needed.
-- Group A and Group B matches alternate, so no team plays in two consecutive slots.
+- **Group stage:** each group plays round robin, 6 matches per group, each team plays 3. Same points and tie-break as Day 1.
+- **Semifinals:** best 2 of each group advance. Group A 1st plays Group B 2nd, Group B 1st plays Group A 2nd.
+- **Final:** the 2 semifinal winners play for 1st and 2nd place.
+- **3rd place match:** the 2 semifinal losers play for 3rd and 4th place.
+- A drawn knockout match goes to a penalty shootout.
+- Same slot format as Day 1: 3 min setup + 5 min match = 8 min. Start 09:00, finish 11:24. No lunch break needed.
+- Group A and Group B matches alternate, so no team plays in two consecutive slots. Rest slots (no match) before the semifinals and before the 3rd place match and final keep teams from playing back-to-back.
 
 | Slot | Setup (3 min) | Match (5 min) | Stage | Team A | Team B |
 |------|---------------|---------------|-------|--------|--------|
-| 1 | 09:00 - 09:03 | 09:03 - 09:08 | Group A | Rank 1 | Rank 4 |
-| 2 | 09:08 - 09:11 | 09:11 - 09:16 | Group B | Rank 2 | Rank 3 |
-| 3 | 09:16 - 09:19 | 09:19 - 09:24 | Group A | Rank 1 | Rank 5 |
-| 4 | 09:24 - 09:27 | 09:27 - 09:32 | Group B | Rank 2 | Rank 6 |
-| 5 | 09:32 - 09:35 | 09:35 - 09:40 | Group A | Rank 4 | Rank 5 |
-| 6 | 09:40 - 09:43 | 09:43 - 09:48 | Group B | Rank 3 | Rank 6 |
-| 7 | 09:48 - 09:51 | 09:51 - 09:56 | **Final** | Group A winner | Group B winner |
+| 1 | 09:00 - 09:03 | 09:03 - 09:08 | Group A | Rank 1 | Rank 8 |
+| 2 | 09:08 - 09:11 | 09:11 - 09:16 | Group A | Rank 4 | Rank 5 |
+| 3 | 09:16 - 09:19 | 09:19 - 09:24 | Group B | Rank 2 | Rank 7 |
+| 4 | 09:24 - 09:27 | 09:27 - 09:32 | Group B | Rank 3 | Rank 6 |
+| 5 | 09:32 - 09:35 | 09:35 - 09:40 | Group A | Rank 1 | Rank 5 |
+| 6 | 09:40 - 09:43 | 09:43 - 09:48 | Group A | Rank 8 | Rank 4 |
+| 7 | 09:48 - 09:51 | 09:51 - 09:56 | Group B | Rank 2 | Rank 6 |
+| 8 | 09:56 - 09:59 | 09:59 - 10:04 | Group B | Rank 7 | Rank 3 |
+| 9 | 10:04 - 10:07 | 10:07 - 10:12 | Group A | Rank 1 | Rank 4 |
+| 10 | 10:12 - 10:15 | 10:15 - 10:20 | Group A | Rank 5 | Rank 8 |
+| 11 | 10:20 - 10:23 | 10:23 - 10:28 | Group B | Rank 2 | Rank 3 |
+| 12 | 10:28 - 10:31 | 10:31 - 10:36 | Group B | Rank 6 | Rank 7 |
+| - | | 10:36 - 10:44 | Rest (no match) | | |
+| 13 | 10:44 - 10:47 | 10:47 - 10:52 | Semifinal 1 | Group A 1st | Group B 2nd |
+| 14 | 10:52 - 10:55 | 10:55 - 11:00 | Semifinal 2 | Group B 1st | Group A 2nd |
+| - | | 11:00 - 11:08 | Rest (no match) | | |
+| 15 | 11:08 - 11:11 | 11:11 - 11:16 | **3rd place** | Loser SF1 | Loser SF2 |
+| 16 | 11:16 - 11:19 | 11:19 - 11:24 | **Final** | Winner SF1 | Winner SF2 |
 
 ## Scoreboard
 
-Fill in after each match. P = played, W = won, L = lost, GF = goals for, GA = goals against, GD = GF - GA, Pts = points (win 3, loss 0). Penalty shootout goals do not count in GF/GA. Ranking rules are in [Day 1 ranking](#day-1-ranking).
+Fill in after each match. P = played, W = won, D = drawn, L = lost, GF = goals for, GA = goals against, GD = GF - GA, Pts = points (win 3, draw 1, loss 0). Penalty shootout goals do not count in GF/GA. Ranking rules are in [Day 1 ranking](#day-1-ranking).
 
 ### Day 1 standings
 
-Top 6 (rank 1 to 6) advance to Day 2. Write the final rank in the Rank column.
+Top 8 (rank 1 to 8) advance to Day 2. Write the final rank in the Rank column.
 
-| Rank | Team | P | W | L | GF | GA | GD | Pts |
-|------|------|---|---|---|----|----|----|-----|
-| | Team 1 | | | | | | | |
-| | Team 2 | | | | | | | |
-| | Team 3 | | | | | | | |
-| | Team 4 | | | | | | | |
-| | Team 5 | | | | | | | |
-| | Team 6 | | | | | | | |
-| | Team 7 | | | | | | | |
-| | Team 8 | | | | | | | |
-| | Team 9 | | | | | | | |
-| | Team 10 | | | | | | | |
-| | Team 11 | | | | | | | |
-| | Team 12 | | | | | | | |
+| Rank | Team | P | W | D | L | GF | GA | GD | Pts |
+|------|------|---|---|---|---|----|----|----|-----|
+| | Team 1 | | | | | | | | |
+| | Team 2 | | | | | | | | |
+| | Team 3 | | | | | | | | |
+| | Team 4 | | | | | | | | |
+| | Team 5 | | | | | | | | |
+| | Team 6 | | | | | | | | |
+| | Team 7 | | | | | | | | |
+| | Team 8 | | | | | | | | |
+| | Team 9 | | | | | | | | |
+| | Team 10 | | | | | | | | |
+| | Team 11 | | | | | | | | |
+| | Team 12 | | | | | | | | |
 
 ### Day 2 group A
 
-| Pos | Team | P | W | L | GF | GA | GD | Pts |
-|------|------|---|---|---|----|----|----|-----|
-| | Rank 1 | | | | | | | |
-| | Rank 4 | | | | | | | |
-| | Rank 5 | | | | | | | |
+| Pos | Team | P | W | D | L | GF | GA | GD | Pts |
+|-----|------|---|---|---|---|----|----|----|-----|
+| | Rank 1 | | | | | | | | |
+| | Rank 4 | | | | | | | | |
+| | Rank 5 | | | | | | | | |
+| | Rank 8 | | | | | | | | |
 
 ### Day 2 group B
 
-| Pos | Team | P | W | L | GF | GA | GD | Pts |
-|------|------|---|---|---|----|----|----|-----|
-| | Rank 2 | | | | | | | |
-| | Rank 3 | | | | | | | |
-| | Rank 6 | | | | | | | |
+| Pos | Team | P | W | D | L | GF | GA | GD | Pts |
+|-----|------|---|---|---|---|----|----|----|-----|
+| | Rank 2 | | | | | | | | |
+| | Rank 3 | | | | | | | | |
+| | Rank 6 | | | | | | | | |
+| | Rank 7 | | | | | | | | |
 
-### Final
+### Day 2 knockout
 
-| Team A (Group A winner) | Score A | Score B | Team B (Group B winner) |
-|-------------------------|---------|---------|-------------------------|
-| | | | |
+| Match | Team A | Score A | Score B | Team B | Winner |
+|-------|--------|---------|---------|--------|--------|
+| Semifinal 1 | Group A 1st | | | Group B 2nd | |
+| Semifinal 2 | Group B 1st | | | Group A 2nd | |
+| 3rd place | Loser SF1 | | | Loser SF2 | |
+| Final | Winner SF1 | | | Winner SF2 | |
 
-| Champion | Runner-up |
-|----------|-----------|
-| | |
+### Final ranking
+
+| Place | Team |
+|-------|------|
+| 1st | |
+| 2nd | |
+| 3rd | |
+| 4th | |
