@@ -6,9 +6,9 @@ Overview and scoreboard: [README.md](README.md).
 
 - [Day 1: setup day (3 Dec 2026)](#day-1-setup-day-3-dec-2026)
 - [Day 2: workshop (4 Dec 2026)](#day-2-workshop-4-dec-2026)
-- [Day 3: round robin](#day-3-round-robin)
+- [Day 3: round robin (5 Dec 2026)](#day-3-round-robin-5-dec-2026)
   - [Round robin ranking](#round-robin-ranking)
-- [Day 4: knockout (top 8 teams)](#day-4-knockout-top-8-teams)
+- [Day 4: knockout, top 8 teams (6 Dec 2026)](#day-4-knockout-top-8-teams-6-dec-2026)
 
 ## Day 1: setup day (3 Dec 2026)
 
@@ -24,7 +24,7 @@ Set up both fields, camera systems and referee computers, and get teams ready fo
 | 12:00 - 13:00 | **Lunch break** |
 | 13:00 - 16:00 | Workshop session 2 |
 
-## Day 3: round robin
+## Day 3: round robin (5 Dec 2026)
 
 Round robin, 11 teams: every team plays every other team once = 55 matches, all on Day 3. Venue is available 10:00 - 17:00. Two fields play in parallel. Each slot = 5 min setup + 5 min match = 10 min, up to 2 matches per slot (28 slots; the last slot uses Field 1 only). System setup 10:00 - 10:30, matches from 10:30, lunch break 12:00 - 13:00, finish 16:10. Each team plays 10 matches. No team plays in two consecutive slots (at least one slot of rest between its matches). Side (first or second team in a match) is not balanced.
 
@@ -67,7 +67,7 @@ Round robin, 11 teams: every team plays every other team once = 55 matches, all 
 
 Win = 3 points, draw = 1 point, loss = 0. Rank by points. Ties broken by head-to-head result, then goal difference, then goals scored. Top 8 teams advance to the knockout on Day 4.
 
-## Day 4: knockout (top 8 teams)
+## Day 4: knockout, top 8 teams (6 Dec 2026)
 
 Top 8 teams from the round robin are seeded by round robin rank and split into 2 groups of 4:
 

@@ -22,8 +22,8 @@ Rules in brief: [RULES.md](RULES.md). Official rules: [AI Robot Football Rules.p
 |-----|------|------|
 | Day 1 | 3 Dec 2026 | Setup day |
 | Day 2 | 4 Dec 2026 | Workshop |
-| Day 3 | TBD | Competition: round robin, all 11 teams, 2 fields |
-| Day 4 | TBD | Competition: knockout, top 8 teams, 2 fields |
+| Day 3 | 5 Dec 2026 | Competition: round robin, all 11 teams, 2 fields |
+| Day 4 | 6 Dec 2026 | Competition: knockout, top 8 teams, 2 fields |
 
 ## Schedule
 
