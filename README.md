@@ -110,3 +110,52 @@ Top 6 teams from Day 1 are seeded by Day 1 rank and split into 2 groups of 3 (sn
 | 5 | 09:32 - 09:35 | 09:35 - 09:40 | Group A | Rank 4 | Rank 5 |
 | 6 | 09:40 - 09:43 | 09:43 - 09:48 | Group B | Rank 3 | Rank 6 |
 | 7 | 09:48 - 09:51 | 09:51 - 09:56 | **Final** | Group A winner | Group B winner |
+
+## Scoreboard
+
+Fill in after each match. P = played, W = won, L = lost, GF = goals for, GA = goals against, GD = GF - GA, Pts = points (win 3, loss 0). Penalty shootout goals do not count in GF/GA. Ranking rules are in [Day 1 ranking](#day-1-ranking).
+
+### Day 1 standings
+
+Top 6 (rank 1 to 6) advance to Day 2. Write the final rank in the Rank column.
+
+| Rank | Team | P | W | L | GF | GA | GD | Pts |
+|------|------|---|---|---|----|----|----|-----|
+| | Team 1 | | | | | | | |
+| | Team 2 | | | | | | | |
+| | Team 3 | | | | | | | |
+| | Team 4 | | | | | | | |
+| | Team 5 | | | | | | | |
+| | Team 6 | | | | | | | |
+| | Team 7 | | | | | | | |
+| | Team 8 | | | | | | | |
+| | Team 9 | | | | | | | |
+| | Team 10 | | | | | | | |
+| | Team 11 | | | | | | | |
+| | Team 12 | | | | | | | |
+
+### Day 2 group A
+
+| Pos | Team | P | W | L | GF | GA | GD | Pts |
+|------|------|---|---|---|----|----|----|-----|
+| | Rank 1 | | | | | | | |
+| | Rank 4 | | | | | | | |
+| | Rank 5 | | | | | | | |
+
+### Day 2 group B
+
+| Pos | Team | P | W | L | GF | GA | GD | Pts |
+|------|------|---|---|---|----|----|----|-----|
+| | Rank 2 | | | | | | | |
+| | Rank 3 | | | | | | | |
+| | Rank 6 | | | | | | | |
+
+### Final
+
+| Team A (Group A winner) | Score A | Score B | Team B (Group B winner) |
+|-------------------------|---------|---------|-------------------------|
+| | | | |
+
+| Champion | Runner-up |
+|----------|-----------|
+| | |
