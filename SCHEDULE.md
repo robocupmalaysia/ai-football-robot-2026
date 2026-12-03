@@ -16,13 +16,13 @@ Set up both fields, camera systems and referee computers, and get teams ready fo
 
 ## Day 2: workshop (4 Dec 2026)
 
-09:00 - 16:00, with lunch 12:00 - 13:00.
+10:00 - 17:00, with lunch 12:00 - 13:00.
 
 | Time | Activity |
 |------|----------|
-| 09:00 - 12:00 | Workshop session 1 |
+| 10:00 - 12:00 | Workshop session 1 |
 | 12:00 - 13:00 | **Lunch break** |
-| 13:00 - 16:00 | Workshop session 2 |
+| 13:00 - 17:00 | Workshop session 2 |
 
 ## Day 3: round robin (5 Dec 2026)
 
