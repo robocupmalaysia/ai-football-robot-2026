@@ -26,40 +26,45 @@ Set up both fields, camera systems and referee computers, and get teams ready fo
 
 ## Day 3: round robin (5 Dec 2026)
 
-Round robin, 11 teams: every team plays every other team once = 55 matches, all on Day 3. Venue is available 10:00 - 17:00. Two fields play in parallel. Each slot = 5 min setup + 5 min match = 10 min, up to 2 matches per slot (28 slots; the last slot uses Field 1 only). System setup 10:00 - 10:30, matches from 10:30, lunch break 12:00 - 13:00, finish 16:10. Each team plays 10 matches. No team plays in two consecutive slots (at least one slot of rest between its matches). Side (first or second team in a match) is not balanced.
+Round robin, 12 teams: every team plays every other team once = 66 matches, all on Day 3. Venue is available 10:00 - 17:00. Two fields play in parallel. Each slot = 5 min setup + 5 min match = 10 min, up to 2 matches per slot (33 slots, both fields used in every slot). System setup 10:00 - 10:30, matches from 10:30, lunch break 12:00 - 13:00, finish 17:00. Each team plays 11 matches. No team plays in two consecutive slots (at least one slot of rest between its matches). Side (first or second team in a match) is not balanced.
 
 | Slot | Setup (5 min) | Match (5 min) | Field 1 | Field 2 |
 |------|---------------|---------------|---------|---------|
 | - | | 10:00 - 10:30 | **System setup** | |
-| 1 | 10:30 - 10:35 | 10:35 - 10:40 | Team 3 v Team 6 | Team 7 v Team 9 |
-| 2 | 10:40 - 10:45 | 10:45 - 10:50 | Team 1 v Team 8 | Team 2 v Team 4 |
-| 3 | 10:50 - 10:55 | 10:55 - 11:00 | Team 3 v Team 5 | Team 10 v Team 11 |
-| 4 | 11:00 - 11:05 | 11:05 - 11:10 | Team 4 v Team 9 | Team 6 v Team 7 |
-| 5 | 11:10 - 11:15 | 11:15 - 11:20 | Team 1 v Team 10 | Team 2 v Team 5 |
-| 6 | 11:20 - 11:25 | 11:25 - 11:30 | Team 3 v Team 9 | Team 8 v Team 11 |
-| 7 | 11:30 - 11:35 | 11:35 - 11:40 | Team 1 v Team 7 | Team 6 v Team 10 |
-| 8 | 11:40 - 11:45 | 11:45 - 11:50 | Team 2 v Team 11 | Team 5 v Team 8 |
-| 9 | 11:50 - 11:55 | 11:55 - 12:00 | Team 1 v Team 3 | Team 4 v Team 6 |
+| 1 | 10:30 - 10:35 | 10:35 - 10:40 | Team 2 v Team 4 | Team 3 v Team 5 |
+| 2 | 10:40 - 10:45 | 10:45 - 10:50 | Team 1 v Team 9 | Team 7 v Team 11 |
+| 3 | 10:50 - 10:55 | 10:55 - 11:00 | Team 6 v Team 10 | Team 8 v Team 12 |
+| 4 | 11:00 - 11:05 | 11:05 - 11:10 | Team 3 v Team 4 | Team 5 v Team 9 |
+| 5 | 11:10 - 11:15 | 11:15 - 11:20 | Team 2 v Team 11 | Team 7 v Team 12 |
+| 6 | 11:20 - 11:25 | 11:25 - 11:30 | Team 1 v Team 10 | Team 6 v Team 8 |
+| 7 | 11:30 - 11:35 | 11:35 - 11:40 | Team 4 v Team 5 | Team 7 v Team 9 |
+| 8 | 11:40 - 11:45 | 11:45 - 11:50 | Team 2 v Team 3 | Team 11 v Team 12 |
+| 9 | 11:50 - 11:55 | 11:55 - 12:00 | Team 1 v Team 6 | Team 8 v Team 10 |
 | - | | 12:00 - 13:00 | **Lunch break** | |
-| 10 | 13:00 - 13:05 | 13:05 - 13:10 | Team 5 v Team 11 | Team 7 v Team 8 |
-| 11 | 13:10 - 13:15 | 13:15 - 13:20 | Team 2 v Team 9 | Team 4 v Team 10 |
-| 12 | 13:20 - 13:25 | 13:25 - 13:30 | Team 3 v Team 11 | Team 6 v Team 8 |
-| 13 | 13:30 - 13:35 | 13:35 - 13:40 | Team 2 v Team 10 | Team 4 v Team 7 |
-| 14 | 13:40 - 13:45 | 13:45 - 13:50 | Team 1 v Team 9 | Team 5 v Team 6 |
-| 15 | 13:50 - 13:55 | 13:55 - 14:00 | Team 3 v Team 4 | Team 7 v Team 11 |
-| 16 | 14:00 - 14:05 | 14:05 - 14:10 | Team 1 v Team 5 | Team 9 v Team 10 |
-| 17 | 14:10 - 14:15 | 14:15 - 14:20 | Team 2 v Team 6 | Team 4 v Team 8 |
-| 18 | 14:20 - 14:25 | 14:25 - 14:30 | Team 3 v Team 7 | Team 5 v Team 10 |
-| 19 | 14:30 - 14:35 | 14:35 - 14:40 | Team 1 v Team 11 | Team 2 v Team 8 |
-| 20 | 14:40 - 14:45 | 14:45 - 14:50 | Team 5 v Team 9 | Team 7 v Team 10 |
-| 21 | 14:50 - 14:55 | 14:55 - 15:00 | Team 1 v Team 2 | Team 4 v Team 11 |
-| 22 | 15:00 - 15:05 | 15:05 - 15:10 | Team 3 v Team 8 | Team 6 v Team 9 |
-| 23 | 15:10 - 15:15 | 15:15 - 15:20 | Team 1 v Team 4 | Team 2 v Team 7 |
-| 24 | 15:20 - 15:25 | 15:25 - 15:30 | Team 6 v Team 11 | Team 8 v Team 9 |
-| 25 | 15:30 - 15:35 | 15:35 - 15:40 | Team 3 v Team 10 | Team 5 v Team 7 |
-| 26 | 15:40 - 15:45 | 15:45 - 15:50 | Team 1 v Team 6 | Team 9 v Team 11 |
-| 27 | 15:50 - 15:55 | 15:55 - 16:00 | Team 2 v Team 3 | Team 8 v Team 10 |
-| 28 | 16:00 - 16:05 | 16:05 - 16:10 | Team 4 v Team 5 | - |
+| 10 | 13:00 - 13:05 | 13:05 - 13:10 | Team 5 v Team 7 | Team 9 v Team 11 |
+| 11 | 13:10 - 13:15 | 13:15 - 13:20 | Team 2 v Team 12 | Team 4 v Team 10 |
+| 12 | 13:20 - 13:25 | 13:25 - 13:30 | Team 1 v Team 3 | Team 6 v Team 9 |
+| 13 | 13:30 - 13:35 | 13:35 - 13:40 | Team 5 v Team 10 | Team 7 v Team 8 |
+| 14 | 13:40 - 13:45 | 13:45 - 13:50 | Team 4 v Team 11 | Team 6 v Team 12 |
+| 15 | 13:50 - 13:55 | 13:55 - 14:00 | Team 1 v Team 2 | Team 3 v Team 9 |
+| 16 | 14:00 - 14:05 | 14:05 - 14:10 | Team 5 v Team 12 | Team 8 v Team 11 |
+| 17 | 14:10 - 14:15 | 14:15 - 14:20 | Team 3 v Team 10 | Team 4 v Team 7 |
+| 18 | 14:20 - 14:25 | 14:25 - 14:30 | Team 2 v Team 8 | Team 5 v Team 6 |
+| 19 | 14:30 - 14:35 | 14:35 - 14:40 | Team 1 v Team 12 | Team 9 v Team 10 |
+| 20 | 14:40 - 14:45 | 14:45 - 14:50 | Team 3 v Team 11 | Team 4 v Team 6 |
+| 21 | 14:50 - 14:55 | 14:55 - 15:00 | Team 1 v Team 7 | Team 5 v Team 8 |
+| 22 | 15:00 - 15:05 | 15:05 - 15:10 | Team 2 v Team 9 | Team 10 v Team 12 |
+| 23 | 15:10 - 15:15 | 15:15 - 15:20 | Team 4 v Team 8 | Team 6 v Team 11 |
+| 24 | 15:20 - 15:25 | 15:25 - 15:30 | Team 2 v Team 7 | Team 3 v Team 12 |
+| 25 | 15:30 - 15:35 | 15:35 - 15:40 | Team 1 v Team 5 | Team 4 v Team 9 |
+| 26 | 15:40 - 15:45 | 15:45 - 15:50 | Team 3 v Team 6 | Team 7 v Team 10 |
+| 27 | 15:50 - 15:55 | 15:55 - 16:00 | Team 1 v Team 11 | Team 8 v Team 9 |
+| 28 | 16:00 - 16:05 | 16:05 - 16:10 | Team 2 v Team 6 | Team 4 v Team 12 |
+| 29 | 16:10 - 16:15 | 16:15 - 16:20 | Team 3 v Team 7 | Team 5 v Team 11 |
+| 30 | 16:20 - 16:25 | 16:25 - 16:30 | Team 1 v Team 8 | Team 2 v Team 10 |
+| 31 | 16:30 - 16:35 | 16:35 - 16:40 | Team 6 v Team 7 | Team 9 v Team 12 |
+| 32 | 16:40 - 16:45 | 16:45 - 16:50 | Team 1 v Team 4 | Team 10 v Team 11 |
+| 33 | 16:50 - 16:55 | 16:55 - 17:00 | Team 2 v Team 5 | Team 3 v Team 8 |
 
 > Note: official match length is 2 x 5 min halves + 5 min break (15 min). A 5-minute match is shorter than that, so it fits only a shortened format. Slot 9 ends 12:00; slot 10 starts after lunch at 13:00.
 
