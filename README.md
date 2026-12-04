@@ -19,7 +19,7 @@ Rules in brief: [RULES.md](RULES.md). Official rules: [AI Robot Football Rules.p
 
 ## Slides
 
-[Slides on Google Drive](https://drive.google.com/file/d/19mJzyGQK0FTHMMr0_U3waKRqTfQi-rI9/view?usp=drive_link). Copy in this repo: [ai-football-robot-slide.pdf](ai-football-robot-slide.pdf).
+Workshop slides: [ai-football-robot-slide.pdf](ai-football-robot-slide.pdf).
 
 ## Event days
 
