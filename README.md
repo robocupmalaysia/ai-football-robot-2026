@@ -8,6 +8,7 @@
 - [Slides](#slides)
 - [Event days](#event-days)
 - [Schedule](#schedule)
+- [Robot IDs](#robot-ids)
 - [Scoreboard](#scoreboard)
   - [Round robin standings](#round-robin-standings)
   - [Day 4 knockout](#day-4-knockout)
@@ -33,6 +34,10 @@ Workshop slides: [ai-football-robot-slide.pdf](ai-football-robot-slide.pdf).
 ## Schedule
 
 Team list, full day-by-day schedule, match order and ranking rules: [SCHEDULE.md](SCHEDULE.md).
+
+## Robot IDs
+
+Robot IDs for each team: [ROBOT_IDS.md](ROBOT_IDS.md).
 
 ## Scoreboard
 
