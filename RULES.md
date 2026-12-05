@@ -36,6 +36,13 @@ Summary of [AI Robot Football Rules.pdf](<AI Robot Football Rules.pdf>). The PDF
 - **Free kick:** after a foul or ball out of play. Ball placed at least 0.2 m inside the boundary line and outside goal area. Opponents stay at least 0.5 m away.
 - **Stuck ball:** no action for 10 s, referee moves ball to nearest open spot.
 
+## No movement (event rule)
+
+Not in the official PDF. Added for this event.
+
+- If the robots of both teams do not move for 30 s, the match in that slot is cancelled.
+- The score is recorded as 0-0.
+
 ## Fouls
 
 - Referee explains the foul, gives the other team a free kick.
