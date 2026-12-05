@@ -32,7 +32,7 @@ Workshop slides: [ai-football-robot-slide.pdf](ai-football-robot-slide.pdf).
 
 ## Schedule
 
-Full day-by-day schedule, match order and ranking rules: [SCHEDULE.md](SCHEDULE.md).
+Team list, full day-by-day schedule, match order and ranking rules: [SCHEDULE.md](SCHEDULE.md).
 
 ## Scoreboard
 
@@ -44,18 +44,18 @@ Top 8 (rank 1 to 8) advance to the knockout. Write the final rank in the Rank co
 
 | Rank | Team | P | W | D | L | GF | GA | GD | Pts |
 |------|------|---|---|---|---|----|----|----|-----|
-| | Team 1 | | | | | | | | |
-| | Team 2 | | | | | | | | |
-| | Team 3 | | | | | | | | |
-| | Team 4 | | | | | | | | |
-| | Team 5 | | | | | | | | |
-| | Team 6 | | | | | | | | |
-| | Team 7 | | | | | | | | |
-| | Team 8 | | | | | | | | |
-| | Team 9 | | | | | | | | |
-| | Team 10 | | | | | | | | |
-| | Team 11 | | | | | | | | |
-| | Team 12 | | | | | | | | |
+| | MRSM Betong | | | | | | | | |
+| | MRSM Kuala Klawang | | | | | | | | |
+| | MRSM Merbok | | | | | | | | |
+| | MRSM Alor Gajah | | | | | | | | |
+| | MRSM Parit | | | | | | | | |
+| | MRSM Gemencheh | | | | | | | | |
+| | MRSM Sultan Azlan Shah | | | | | | | | |
+| | MRSM Gerik | | | | | | | | |
+| | MRSM Kuantan | | | | | | | | |
+| | MRSM Jeli | | | | | | | | |
+| | MRSM Tun Abdul Razak | | | | | | | | |
+| | MRSM Batu Pahat | | | | | | | | |
 
 ### Day 4 knockout
 

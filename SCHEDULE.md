@@ -4,11 +4,29 @@ Overview and scoreboard: [README.md](README.md).
 
 ## Table of contents
 
+- [Teams](#teams)
 - [Day 1: setup day (3 Dec 2026)](#day-1-setup-day-3-dec-2026)
 - [Day 2: workshop (4 Dec 2026)](#day-2-workshop-4-dec-2026)
 - [Day 3: round robin (5 Dec 2026)](#day-3-round-robin-5-dec-2026)
   - [Round robin ranking](#round-robin-ranking)
 - [Day 4: knockout, top 8 teams (6 Dec 2026)](#day-4-knockout-top-8-teams-6-dec-2026)
+
+## Teams
+
+| No. | Team | State |
+|-----|------|-------|
+| 1 | MRSM Betong | Sarawak |
+| 2 | MRSM Kuala Klawang | Negeri Sembilan |
+| 3 | MRSM Merbok | Kedah |
+| 4 | MRSM Alor Gajah | Melaka |
+| 5 | MRSM Parit | Perak |
+| 6 | MRSM Gemencheh | Negeri Sembilan |
+| 7 | MRSM Sultan Azlan Shah | Perak |
+| 8 | MRSM Gerik | Perak |
+| 9 | MRSM Kuantan | Pahang |
+| 10 | MRSM Jeli | Kelantan |
+| 11 | MRSM Tun Abdul Razak | Pahang |
+| 12 | MRSM Batu Pahat | Johor |
 
 ## Day 1: setup day (3 Dec 2026)
 
@@ -31,40 +49,40 @@ Round robin, 12 teams: every team plays every other team once = 66 matches, all 
 | Slot | Setup (5 min) | Match (5 min) | Field 1 | Field 2 |
 |------|---------------|---------------|---------|---------|
 | - | | 10:00 - 10:30 | **System setup** | |
-| 1 | 10:30 - 10:35 | 10:35 - 10:40 | Team 2 v Team 4 | Team 3 v Team 5 |
-| 2 | 10:40 - 10:45 | 10:45 - 10:50 | Team 1 v Team 9 | Team 7 v Team 11 |
-| 3 | 10:50 - 10:55 | 10:55 - 11:00 | Team 6 v Team 10 | Team 8 v Team 12 |
-| 4 | 11:00 - 11:05 | 11:05 - 11:10 | Team 3 v Team 4 | Team 5 v Team 9 |
-| 5 | 11:10 - 11:15 | 11:15 - 11:20 | Team 2 v Team 11 | Team 7 v Team 12 |
-| 6 | 11:20 - 11:25 | 11:25 - 11:30 | Team 1 v Team 10 | Team 6 v Team 8 |
-| 7 | 11:30 - 11:35 | 11:35 - 11:40 | Team 4 v Team 5 | Team 7 v Team 9 |
-| 8 | 11:40 - 11:45 | 11:45 - 11:50 | Team 2 v Team 3 | Team 11 v Team 12 |
-| 9 | 11:50 - 11:55 | 11:55 - 12:00 | Team 1 v Team 6 | Team 8 v Team 10 |
+| 1 | 10:30 - 10:35 | 10:35 - 10:40 | MRSM Kuala Klawang v MRSM Alor Gajah | MRSM Merbok v MRSM Parit |
+| 2 | 10:40 - 10:45 | 10:45 - 10:50 | MRSM Betong v MRSM Kuantan | MRSM Sultan Azlan Shah v MRSM Tun Abdul Razak |
+| 3 | 10:50 - 10:55 | 10:55 - 11:00 | MRSM Gemencheh v MRSM Jeli | MRSM Gerik v MRSM Batu Pahat |
+| 4 | 11:00 - 11:05 | 11:05 - 11:10 | MRSM Merbok v MRSM Alor Gajah | MRSM Parit v MRSM Kuantan |
+| 5 | 11:10 - 11:15 | 11:15 - 11:20 | MRSM Kuala Klawang v MRSM Tun Abdul Razak | MRSM Sultan Azlan Shah v MRSM Batu Pahat |
+| 6 | 11:20 - 11:25 | 11:25 - 11:30 | MRSM Betong v MRSM Jeli | MRSM Gemencheh v MRSM Gerik |
+| 7 | 11:30 - 11:35 | 11:35 - 11:40 | MRSM Alor Gajah v MRSM Parit | MRSM Sultan Azlan Shah v MRSM Kuantan |
+| 8 | 11:40 - 11:45 | 11:45 - 11:50 | MRSM Kuala Klawang v MRSM Merbok | MRSM Tun Abdul Razak v MRSM Batu Pahat |
+| 9 | 11:50 - 11:55 | 11:55 - 12:00 | MRSM Betong v MRSM Gemencheh | MRSM Gerik v MRSM Jeli |
 | - | | 12:00 - 13:00 | **Lunch break** | |
-| 10 | 13:00 - 13:05 | 13:05 - 13:10 | Team 5 v Team 7 | Team 9 v Team 11 |
-| 11 | 13:10 - 13:15 | 13:15 - 13:20 | Team 2 v Team 12 | Team 4 v Team 10 |
-| 12 | 13:20 - 13:25 | 13:25 - 13:30 | Team 1 v Team 3 | Team 6 v Team 9 |
-| 13 | 13:30 - 13:35 | 13:35 - 13:40 | Team 5 v Team 10 | Team 7 v Team 8 |
-| 14 | 13:40 - 13:45 | 13:45 - 13:50 | Team 4 v Team 11 | Team 6 v Team 12 |
-| 15 | 13:50 - 13:55 | 13:55 - 14:00 | Team 1 v Team 2 | Team 3 v Team 9 |
-| 16 | 14:00 - 14:05 | 14:05 - 14:10 | Team 5 v Team 12 | Team 8 v Team 11 |
-| 17 | 14:10 - 14:15 | 14:15 - 14:20 | Team 3 v Team 10 | Team 4 v Team 7 |
-| 18 | 14:20 - 14:25 | 14:25 - 14:30 | Team 2 v Team 8 | Team 5 v Team 6 |
-| 19 | 14:30 - 14:35 | 14:35 - 14:40 | Team 1 v Team 12 | Team 9 v Team 10 |
-| 20 | 14:40 - 14:45 | 14:45 - 14:50 | Team 3 v Team 11 | Team 4 v Team 6 |
-| 21 | 14:50 - 14:55 | 14:55 - 15:00 | Team 1 v Team 7 | Team 5 v Team 8 |
-| 22 | 15:00 - 15:05 | 15:05 - 15:10 | Team 2 v Team 9 | Team 10 v Team 12 |
-| 23 | 15:10 - 15:15 | 15:15 - 15:20 | Team 4 v Team 8 | Team 6 v Team 11 |
-| 24 | 15:20 - 15:25 | 15:25 - 15:30 | Team 2 v Team 7 | Team 3 v Team 12 |
-| 25 | 15:30 - 15:35 | 15:35 - 15:40 | Team 1 v Team 5 | Team 4 v Team 9 |
-| 26 | 15:40 - 15:45 | 15:45 - 15:50 | Team 3 v Team 6 | Team 7 v Team 10 |
-| 27 | 15:50 - 15:55 | 15:55 - 16:00 | Team 1 v Team 11 | Team 8 v Team 9 |
-| 28 | 16:00 - 16:05 | 16:05 - 16:10 | Team 2 v Team 6 | Team 4 v Team 12 |
-| 29 | 16:10 - 16:15 | 16:15 - 16:20 | Team 3 v Team 7 | Team 5 v Team 11 |
-| 30 | 16:20 - 16:25 | 16:25 - 16:30 | Team 1 v Team 8 | Team 2 v Team 10 |
-| 31 | 16:30 - 16:35 | 16:35 - 16:40 | Team 6 v Team 7 | Team 9 v Team 12 |
-| 32 | 16:40 - 16:45 | 16:45 - 16:50 | Team 1 v Team 4 | Team 10 v Team 11 |
-| 33 | 16:50 - 16:55 | 16:55 - 17:00 | Team 2 v Team 5 | Team 3 v Team 8 |
+| 10 | 13:00 - 13:05 | 13:05 - 13:10 | MRSM Parit v MRSM Sultan Azlan Shah | MRSM Kuantan v MRSM Tun Abdul Razak |
+| 11 | 13:10 - 13:15 | 13:15 - 13:20 | MRSM Kuala Klawang v MRSM Batu Pahat | MRSM Alor Gajah v MRSM Jeli |
+| 12 | 13:20 - 13:25 | 13:25 - 13:30 | MRSM Betong v MRSM Merbok | MRSM Gemencheh v MRSM Kuantan |
+| 13 | 13:30 - 13:35 | 13:35 - 13:40 | MRSM Parit v MRSM Jeli | MRSM Sultan Azlan Shah v MRSM Gerik |
+| 14 | 13:40 - 13:45 | 13:45 - 13:50 | MRSM Alor Gajah v MRSM Tun Abdul Razak | MRSM Gemencheh v MRSM Batu Pahat |
+| 15 | 13:50 - 13:55 | 13:55 - 14:00 | MRSM Betong v MRSM Kuala Klawang | MRSM Merbok v MRSM Kuantan |
+| 16 | 14:00 - 14:05 | 14:05 - 14:10 | MRSM Parit v MRSM Batu Pahat | MRSM Gerik v MRSM Tun Abdul Razak |
+| 17 | 14:10 - 14:15 | 14:15 - 14:20 | MRSM Merbok v MRSM Jeli | MRSM Alor Gajah v MRSM Sultan Azlan Shah |
+| 18 | 14:20 - 14:25 | 14:25 - 14:30 | MRSM Kuala Klawang v MRSM Gerik | MRSM Parit v MRSM Gemencheh |
+| 19 | 14:30 - 14:35 | 14:35 - 14:40 | MRSM Betong v MRSM Batu Pahat | MRSM Kuantan v MRSM Jeli |
+| 20 | 14:40 - 14:45 | 14:45 - 14:50 | MRSM Merbok v MRSM Tun Abdul Razak | MRSM Alor Gajah v MRSM Gemencheh |
+| 21 | 14:50 - 14:55 | 14:55 - 15:00 | MRSM Betong v MRSM Sultan Azlan Shah | MRSM Parit v MRSM Gerik |
+| 22 | 15:00 - 15:05 | 15:05 - 15:10 | MRSM Kuala Klawang v MRSM Kuantan | MRSM Jeli v MRSM Batu Pahat |
+| 23 | 15:10 - 15:15 | 15:15 - 15:20 | MRSM Alor Gajah v MRSM Gerik | MRSM Gemencheh v MRSM Tun Abdul Razak |
+| 24 | 15:20 - 15:25 | 15:25 - 15:30 | MRSM Kuala Klawang v MRSM Sultan Azlan Shah | MRSM Merbok v MRSM Batu Pahat |
+| 25 | 15:30 - 15:35 | 15:35 - 15:40 | MRSM Betong v MRSM Parit | MRSM Alor Gajah v MRSM Kuantan |
+| 26 | 15:40 - 15:45 | 15:45 - 15:50 | MRSM Merbok v MRSM Gemencheh | MRSM Sultan Azlan Shah v MRSM Jeli |
+| 27 | 15:50 - 15:55 | 15:55 - 16:00 | MRSM Betong v MRSM Tun Abdul Razak | MRSM Gerik v MRSM Kuantan |
+| 28 | 16:00 - 16:05 | 16:05 - 16:10 | MRSM Kuala Klawang v MRSM Gemencheh | MRSM Alor Gajah v MRSM Batu Pahat |
+| 29 | 16:10 - 16:15 | 16:15 - 16:20 | MRSM Merbok v MRSM Sultan Azlan Shah | MRSM Parit v MRSM Tun Abdul Razak |
+| 30 | 16:20 - 16:25 | 16:25 - 16:30 | MRSM Betong v MRSM Gerik | MRSM Kuala Klawang v MRSM Jeli |
+| 31 | 16:30 - 16:35 | 16:35 - 16:40 | MRSM Gemencheh v MRSM Sultan Azlan Shah | MRSM Kuantan v MRSM Batu Pahat |
+| 32 | 16:40 - 16:45 | 16:45 - 16:50 | MRSM Betong v MRSM Alor Gajah | MRSM Jeli v MRSM Tun Abdul Razak |
+| 33 | 16:50 - 16:55 | 16:55 - 17:00 | MRSM Kuala Klawang v MRSM Parit | MRSM Merbok v MRSM Gerik |
 
 > Note: official match length is 2 x 5 min halves + 5 min break (15 min). A 5-minute match is shorter than that, so it fits only a shortened format. Slot 9 ends 12:00; slot 10 starts after lunch at 13:00.
 
