@@ -29,7 +29,7 @@ Workshop slides: [ai-football-robot-slide.pdf](ai-football-robot-slide.pdf).
 | Day 1 | 3 Dec 2026 | Setup day |
 | Day 2 | 4 Dec 2026 | Workshop |
 | Day 3 | 5 Dec 2026 | Competition: round robin, all 12 teams, 2 fields |
-| Day 4 | 6 Dec 2026 | Competition: knockout, top 8 teams, 2 fields |
+| Day 4 | 6 Dec 2026 | Competition: last 13 round robin matches from 14:00, then knockout from 15:30, top 8 teams, 2 fields |
 
 ## Schedule
 

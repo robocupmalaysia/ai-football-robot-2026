@@ -76,17 +76,17 @@ Round robin, 12 teams: every team plays every other team once = 66 matches, all 
 | 24 | 17:20 - 17:25 | 17:25 - 17:30 | MRSM Kuala Klawang v MRSM Sultan Azlan Shah | MRSM Merbok v MRSM Batu Pahat |
 | 25 | 17:30 - 17:35 | 17:35 - 17:40 | MRSM Betong v MRSM Parit | MRSM Alor Gajah v MRSM Kuantan |
 | 26 | 17:40 - 17:45 | 17:45 - 17:50 | MRSM Merbok v MRSM Gemencheh | MRSM Sultan Azlan Shah v MRSM Jeli |
-| 27 | 17:50 - 17:55 | 17:55 - 18:00 | MRSM Betong v MRSM Tun Abdul Razak | MRSM Gerik v MRSM Kuantan |
-| 28 | 18:00 - 18:05 | 18:05 - 18:10 | MRSM Kuala Klawang v MRSM Gemencheh | MRSM Alor Gajah v MRSM Batu Pahat |
-| 29 | 18:10 - 18:15 | 18:15 - 18:20 | MRSM Merbok v MRSM Sultan Azlan Shah | MRSM Parit v MRSM Tun Abdul Razak |
-| 30 | 18:20 - 18:25 | 18:25 - 18:30 | MRSM Betong v MRSM Gerik | MRSM Kuala Klawang v MRSM Jeli |
-| 31 | 18:30 - 18:35 | 18:35 - 18:40 | MRSM Gemencheh v MRSM Sultan Azlan Shah | MRSM Kuantan v MRSM Batu Pahat |
-| 32 | 18:40 - 18:45 | 18:45 - 18:50 | MRSM Betong v MRSM Alor Gajah | MRSM Jeli v MRSM Tun Abdul Razak |
-| 33 | 18:50 - 18:55 | 18:55 - 19:00 | MRSM Kuala Klawang v MRSM Parit | MRSM Merbok v MRSM Gerik |
+| 27 | 17:50 - 17:55 | 17:55 - 18:00 | MRSM Betong v MRSM Tun Abdul Razak | ~~MRSM Gerik v MRSM Kuantan~~ (Day 4) |
+| 28 | 18:00 - 18:05 | 18:05 - 18:10 | ~~MRSM Kuala Klawang v MRSM Gemencheh~~ (Day 4) | ~~MRSM Alor Gajah v MRSM Batu Pahat~~ (Day 4) |
+| 29 | 18:10 - 18:15 | 18:15 - 18:20 | ~~MRSM Merbok v MRSM Sultan Azlan Shah~~ (Day 4) | ~~MRSM Parit v MRSM Tun Abdul Razak~~ (Day 4) |
+| 30 | 18:20 - 18:25 | 18:25 - 18:30 | ~~MRSM Betong v MRSM Gerik~~ (Day 4) | ~~MRSM Kuala Klawang v MRSM Jeli~~ (Day 4) |
+| 31 | 18:30 - 18:35 | 18:35 - 18:40 | ~~MRSM Gemencheh v MRSM Sultan Azlan Shah~~ (Day 4) | ~~MRSM Kuantan v MRSM Batu Pahat~~ (Day 4) |
+| 32 | 18:40 - 18:45 | 18:45 - 18:50 | ~~MRSM Betong v MRSM Alor Gajah~~ (Day 4) | ~~MRSM Jeli v MRSM Tun Abdul Razak~~ (Day 4) |
+| 33 | 18:50 - 18:55 | 18:55 - 19:00 | ~~MRSM Kuala Klawang v MRSM Parit~~ (Day 4) | ~~MRSM Merbok v MRSM Gerik~~ (Day 4) |
 
 > Note: official match length is 2 x 5 min halves + 5 min break (15 min). A 5-minute match is shorter than that, so it fits only a shortened format.
 
-**If not finished by 21:00:** the remaining matches are played on Day 4 morning, and the Day 4 knockout moves to the evening.
+**Day 3 result:** 53 of 66 matches were played. The 13 struck-through matches (54 to 66) moved to Day 4 morning, see [Day 4](#day-4-knockout-top-8-teams-6-dec-2026).
 
 ### Round robin ranking
 
@@ -94,7 +94,21 @@ Win = 3 points, draw = 1 point, loss = 0. Rank by points. Ties broken by head-to
 
 ## Day 4: knockout, top 8 teams (6 Dec 2026)
 
-> If Day 3 is not finished by 21:00, the remaining round robin matches are played on Day 4 morning and the knockout below moves to the evening. New knockout times to be confirmed.
+### Start of Day 4: remaining round robin matches
+
+13 round robin matches (54 to 66) were not played on Day 3. They are played first on Day 4, starting at 14:00, in the original order, so no team plays in two consecutive slots. Matches from 14:00, finish 15:10. Slot R1 uses Field 2 only. The knockout below starts after a 20-minute ranking check, 15:10 - 15:30. Seeding is final only after all 66 round robin matches are scored and ties are settled.
+
+| Slot | Setup (5 min) | Match (5 min) | Field 1 | Field 2 |
+|------|---------------|---------------|---------|---------|
+| R1 | 14:00 - 14:05 | 14:05 - 14:10 | - | MRSM Gerik v MRSM Kuantan |
+| R2 | 14:10 - 14:15 | 14:15 - 14:20 | MRSM Kuala Klawang v MRSM Gemencheh | MRSM Alor Gajah v MRSM Batu Pahat |
+| R3 | 14:20 - 14:25 | 14:25 - 14:30 | MRSM Merbok v MRSM Sultan Azlan Shah | MRSM Parit v MRSM Tun Abdul Razak |
+| R4 | 14:30 - 14:35 | 14:35 - 14:40 | MRSM Betong v MRSM Gerik | MRSM Kuala Klawang v MRSM Jeli |
+| R5 | 14:40 - 14:45 | 14:45 - 14:50 | MRSM Gemencheh v MRSM Sultan Azlan Shah | MRSM Kuantan v MRSM Batu Pahat |
+| R6 | 14:50 - 14:55 | 14:55 - 15:00 | MRSM Betong v MRSM Alor Gajah | MRSM Jeli v MRSM Tun Abdul Razak |
+| R7 | 15:00 - 15:05 | 15:05 - 15:10 | MRSM Kuala Klawang v MRSM Parit | MRSM Merbok v MRSM Gerik |
+
+### Afterwards: knockout from 15:30
 
 Top 8 teams from the round robin are seeded by round robin rank and split into 2 groups of 4:
 
@@ -109,19 +123,19 @@ Top 8 teams from the round robin are seeded by round robin rank and split into 2
 - **Final:** the 2 group winners play for 1st and 2nd place.
 - **3rd place match:** the 2 group final losers play for 3rd and 4th place.
 - A drawn match goes to a penalty shootout.
-- Each slot = 3 min setup + 5 min match = 8 min. System setup 10:00 - 10:30, matches from 10:30, finish 11:44. No lunch break needed.
+- Each slot = 3 min setup + 5 min match = 8 min. Ranking and system check 15:10 - 15:30, matches from 15:30, finish 16:44.
 - There is a 10-minute break after each semifinal slot.
 - Both fields are used for the group semifinals and group finals. The 3rd place match and the final are played one at a time on Field 1.
 - No team plays back-to-back: there is at least one 10-minute break between a team's matches.
 
 | Slot | Setup (3 min) | Match (5 min) | Field 1 | Field 2 |
 |------|---------------|---------------|---------|---------|
-| - | | 10:00 - 10:30 | **System setup** | |
-| 1 | 10:30 - 10:33 | 10:33 - 10:38 | Group A semifinal 1: Rank 1 v Rank 8 | Group A semifinal 2: Rank 4 v Rank 5 |
-| - | | 10:38 - 10:48 | Break (no match) | |
-| 2 | 10:48 - 10:51 | 10:51 - 10:56 | Group B semifinal 1: Rank 2 v Rank 7 | Group B semifinal 2: Rank 3 v Rank 6 |
-| - | | 10:56 - 11:06 | Break (no match) | |
-| 3 | 11:06 - 11:09 | 11:09 - 11:14 | Group A final: Winner A SF1 v Winner A SF2 | Group B final: Winner B SF1 v Winner B SF2 |
-| - | | 11:14 - 11:28 | Break (no match) | |
-| 4 | 11:28 - 11:31 | 11:31 - 11:36 | **3rd place**: Loser Group A final v Loser Group B final | - |
-| 5 | 11:36 - 11:39 | 11:39 - 11:44 | **Final**: Winner Group A v Winner Group B | - |
+| - | | 15:10 - 15:30 | **Ranking and system check** | |
+| 1 | 15:30 - 15:33 | 15:33 - 15:38 | Group A semifinal 1: Rank 1 v Rank 8 | Group A semifinal 2: Rank 4 v Rank 5 |
+| - | | 15:38 - 15:48 | Break (no match) | |
+| 2 | 15:48 - 15:51 | 15:51 - 15:56 | Group B semifinal 1: Rank 2 v Rank 7 | Group B semifinal 2: Rank 3 v Rank 6 |
+| - | | 15:56 - 16:06 | Break (no match) | |
+| 3 | 16:06 - 16:09 | 16:09 - 16:14 | Group A final: Winner A SF1 v Winner A SF2 | Group B final: Winner B SF1 v Winner B SF2 |
+| - | | 16:14 - 16:28 | Break (no match) | |
+| 4 | 16:28 - 16:31 | 16:31 - 16:36 | **3rd place**: Loser Group A final v Loser Group B final | - |
+| 5 | 16:36 - 16:39 | 16:39 - 16:44 | **Final**: Winner Group A v Winner Group B | - |
