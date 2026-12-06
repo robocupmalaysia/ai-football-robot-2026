@@ -47,22 +47,22 @@ Fill in after each match. P = played, W = won, D = drawn, L = lost, GF = goals f
 
 Top 8 (rank 1 to 8) advance to the knockout. Write the final rank in the Rank column.
 
-**Partial standings:** 13 of 66 round robin matches played. Order is provisional.
+**Partial standings:** 53 of 66 round robin matches played. The other 13 are played on Day 4. Order is provisional.
 
 | Rank | Team | P | W | D | L | GF | GA | GD | Pts |
 |------|------|---|---|---|---|----|----|----|-----|
-| | MRSM Kuala Klawang | 2 | 1 | 1 | 0 | 1 | 0 | 1 | |
-| | MRSM Jeli | 2 | 1 | 1 | 0 | 1 | 0 | 1 | |
-| | MRSM Alor Gajah | 3 | 1 | 1 | 1 | 1 | 1 | 0 | |
-| | MRSM Sultan Azlan Shah | 2 | 0 | 2 | 0 | 0 | 0 | 0 | |
-| | MRSM Gerik | 2 | 0 | 2 | 0 | 0 | 0 | 0 | |
-| | MRSM Batu Pahat | 2 | 0 | 2 | 0 | 0 | 0 | 0 | |
-| | MRSM Parit | 3 | 0 | 2 | 1 | 0 | 1 | -1 | |
-| | MRSM Merbok | 2 | 0 | 2 | 0 | 0 | 0 | 0 | |
-| | MRSM Gemencheh | 2 | 0 | 2 | 0 | 0 | 0 | 0 | |
-| | MRSM Kuantan | 2 | 0 | 2 | 0 | 0 | 0 | 0 | |
-| | MRSM Tun Abdul Razak | 2 | 0 | 2 | 0 | 0 | 0 | 0 | |
-| | MRSM Betong | 2 | 0 | 1 | 1 | 0 | 1 | -1 | |
+| | MRSM Alor Gajah | 9 | 5 | 3 | 1 | 11 | 1 | 10 | |
+| | MRSM Gerik | 8 | 3 | 5 | 0 | 4 | 0 | 4 | |
+| | MRSM Merbok | 9 | 1 | 8 | 0 | 1 | 0 | 1 | |
+| | MRSM Kuala Klawang | 8 | 1 | 7 | 0 | 1 | 0 | 1 | |
+| | MRSM Kuantan | 9 | 1 | 7 | 1 | 1 | 2 | -1 | |
+| | MRSM Batu Pahat | 9 | 0 | 9 | 0 | 0 | 0 | 0 | |
+| | MRSM Jeli | 9 | 1 | 6 | 2 | 1 | 2 | -1 | |
+| | MRSM Tun Abdul Razak | 9 | 1 | 6 | 2 | 1 | 4 | -3 | |
+| | MRSM Gemencheh | 9 | 0 | 8 | 1 | 0 | 1 | -1 | |
+| | MRSM Betong | 9 | 0 | 7 | 2 | 0 | 2 | -2 | |
+| | MRSM Parit | 9 | 0 | 7 | 2 | 0 | 3 | -3 | |
+| | MRSM Sultan Azlan Shah | 9 | 0 | 7 | 2 | 0 | 5 | -5 | |
 
 ### Day 4 knockout
 
