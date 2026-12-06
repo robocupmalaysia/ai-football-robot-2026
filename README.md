@@ -107,9 +107,9 @@ Jeli (5) ───────────────┘                       
 
 | Award | Team |
 |-------|------|
-| 1st place | MRSM Alor Gajah |
-| 2nd place | MRSM Gerik |
-| 3rd place | MRSM Kuala Klawang |
-| Golden Shoes | MRSM Alor Gajah |
-| Rising Star | MRSM Merbok |
-| Best Technical | MRSM Gerik |
+| 1st place 🥇 | MRSM Alor Gajah |
+| 2nd place 🥈 | MRSM Gerik |
+| 3rd place 🥉 | MRSM Kuala Klawang |
+| Golden Shoes 👟 | MRSM Alor Gajah |
+| Rising Star 🌟 | MRSM Merbok |
+| Best Technical 🛠️ | MRSM Gerik |
