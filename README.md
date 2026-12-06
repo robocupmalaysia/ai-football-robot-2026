@@ -66,12 +66,12 @@ All 66 round robin matches played. Values from the `official_scoreboard` sheet t
 
 ### Day 4 knockout
 
-Seeds from the `official_scoreboard` sheet tab. MRSM Sultan Azlan Shah and MRSM Kuantan are tied on rank 7 there, so which one is seed 7 and which is seed 8 is not decided yet.
+Seeds from the `official_scoreboard` sheet tab. MRSM Sultan Azlan Shah and MRSM Kuantan were tied on rank 7 there. A random draw decided: MRSM Kuantan takes seed 7, MRSM Sultan Azlan Shah takes seed 8.
 
 | Match | Team A | Score A | Score B | Team B | Winner |
 |-------|--------|---------|---------|--------|--------|
-| Group A semifinal 1 | MRSM Alor Gajah (Rank 1) | | | MRSM Sultan Azlan Shah / MRSM Kuantan (tied rank 7) | |
-| Group B semifinal 1 | MRSM Gerik (Rank 2) | | | MRSM Sultan Azlan Shah / MRSM Kuantan (tied rank 7) | |
+| Group A semifinal 1 | MRSM Alor Gajah (Rank 1) | | | MRSM Sultan Azlan Shah (Rank 8) | |
+| Group B semifinal 1 | MRSM Gerik (Rank 2) | | | MRSM Kuantan (Rank 7) | |
 | Group A semifinal 2 | MRSM Merbok (Rank 4) | | | MRSM Jeli (Rank 5) | |
 | Group B semifinal 2 | MRSM Kuala Klawang (Rank 3) | | | MRSM Tun Abdul Razak (Rank 6) | |
 | Group A final | Winner A SF1 | | | Winner A SF2 | |
