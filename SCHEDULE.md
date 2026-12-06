@@ -76,17 +76,17 @@ Round robin, 12 teams: every team plays every other team once = 66 matches, all 
 | 24 | 17:20 - 17:25 | 17:25 - 17:30 | MRSM Kuala Klawang v MRSM Sultan Azlan Shah | MRSM Merbok v MRSM Batu Pahat |
 | 25 | 17:30 - 17:35 | 17:35 - 17:40 | MRSM Betong v MRSM Parit | MRSM Alor Gajah v MRSM Kuantan |
 | 26 | 17:40 - 17:45 | 17:45 - 17:50 | MRSM Merbok v MRSM Gemencheh | MRSM Sultan Azlan Shah v MRSM Jeli |
-| 27 | 17:50 - 17:55 | 17:55 - 18:00 | MRSM Betong v MRSM Tun Abdul Razak | ~~MRSM Gerik v MRSM Kuantan~~ (Day 4) |
-| 28 | 18:00 - 18:05 | 18:05 - 18:10 | ~~MRSM Kuala Klawang v MRSM Gemencheh~~ (Day 4) | ~~MRSM Alor Gajah v MRSM Batu Pahat~~ (Day 4) |
-| 29 | 18:10 - 18:15 | 18:15 - 18:20 | ~~MRSM Merbok v MRSM Sultan Azlan Shah~~ (Day 4) | ~~MRSM Parit v MRSM Tun Abdul Razak~~ (Day 4) |
-| 30 | 18:20 - 18:25 | 18:25 - 18:30 | ~~MRSM Betong v MRSM Gerik~~ (Day 4) | ~~MRSM Kuala Klawang v MRSM Jeli~~ (Day 4) |
-| 31 | 18:30 - 18:35 | 18:35 - 18:40 | ~~MRSM Gemencheh v MRSM Sultan Azlan Shah~~ (Day 4) | ~~MRSM Kuantan v MRSM Batu Pahat~~ (Day 4) |
-| 32 | 18:40 - 18:45 | 18:45 - 18:50 | ~~MRSM Betong v MRSM Alor Gajah~~ (Day 4) | ~~MRSM Jeli v MRSM Tun Abdul Razak~~ (Day 4) |
-| 33 | 18:50 - 18:55 | 18:55 - 19:00 | ~~MRSM Kuala Klawang v MRSM Parit~~ (Day 4) | ~~MRSM Merbok v MRSM Gerik~~ (Day 4) |
+| 27 | 17:50 - 17:55 | 17:55 - 18:00 | MRSM Betong v MRSM Tun Abdul Razak | - |
+| 28 | 18:00 - 18:05 | 18:05 - 18:10 | - | - |
+| 29 | 18:10 - 18:15 | 18:15 - 18:20 | - | - |
+| 30 | 18:20 - 18:25 | 18:25 - 18:30 | - | - |
+| 31 | 18:30 - 18:35 | 18:35 - 18:40 | - | - |
+| 32 | 18:40 - 18:45 | 18:45 - 18:50 | - | - |
+| 33 | 18:50 - 18:55 | 18:55 - 19:00 | - | - |
 
 > Note: official match length is 2 x 5 min halves + 5 min break (15 min). A 5-minute match is shorter than that, so it fits only a shortened format.
 
-**Day 3 result:** 53 of 66 matches were played. The 13 struck-through matches (54 to 66) moved to Day 4 morning, see [Day 4](#day-4-knockout-top-8-teams-6-dec-2026).
+**Day 3 result:** 53 of 66 matches were played. The 13 matches shown as - (54 to 66) moved to Day 4, see [Day 4](#day-4-knockout-top-8-teams-6-dec-2026).
 
 ### Round robin ranking
 
