@@ -51,18 +51,18 @@ Top 8 (rank 1 to 8) advance to the knockout. Write the final rank in the Rank co
 
 | Rank | Team | P | W | D | L | GF | GA | GD | Pts |
 |------|------|---|---|---|---|----|----|----|-----|
-| | MRSM Alor Gajah | 9 | 5 | 3 | 1 | 11 | 1 | 10 | |
-| | MRSM Gerik | 8 | 3 | 5 | 0 | 4 | 0 | 4 | |
-| | MRSM Merbok | 9 | 1 | 8 | 0 | 1 | 0 | 1 | |
-| | MRSM Kuala Klawang | 8 | 1 | 7 | 0 | 1 | 0 | 1 | |
-| | MRSM Kuantan | 9 | 1 | 7 | 1 | 1 | 2 | -1 | |
-| | MRSM Batu Pahat | 9 | 0 | 9 | 0 | 0 | 0 | 0 | |
-| | MRSM Jeli | 9 | 1 | 6 | 2 | 1 | 2 | -1 | |
-| | MRSM Tun Abdul Razak | 9 | 1 | 6 | 2 | 1 | 4 | -3 | |
-| | MRSM Gemencheh | 9 | 0 | 8 | 1 | 0 | 1 | -1 | |
-| | MRSM Betong | 9 | 0 | 7 | 2 | 0 | 2 | -2 | |
-| | MRSM Parit | 9 | 0 | 7 | 2 | 0 | 3 | -3 | |
-| | MRSM Sultan Azlan Shah | 9 | 0 | 7 | 2 | 0 | 5 | -5 | |
+| | MRSM Alor Gajah | 9 | 5 | 3 | 1 | 11 | 1 | 10 | 18 |
+| | MRSM Gerik | 8 | 3 | 5 | 0 | 4 | 0 | 4 | 14 |
+| | MRSM Merbok | 9 | 1 | 8 | 0 | 1 | 0 | 1 | 11 |
+| | MRSM Kuala Klawang | 8 | 1 | 7 | 0 | 1 | 0 | 1 | 10 |
+| | MRSM Kuantan | 9 | 1 | 7 | 1 | 1 | 2 | -1 | 10 |
+| | MRSM Batu Pahat | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 9 |
+| | MRSM Jeli | 9 | 1 | 6 | 2 | 1 | 2 | -1 | 9 |
+| | MRSM Tun Abdul Razak | 9 | 1 | 6 | 2 | 1 | 4 | -3 | 9 |
+| | MRSM Gemencheh | 9 | 0 | 8 | 1 | 0 | 1 | -1 | 8 |
+| | MRSM Betong | 9 | 0 | 7 | 2 | 0 | 2 | -2 | 7 |
+| | MRSM Parit | 9 | 0 | 7 | 2 | 0 | 3 | -3 | 7 |
+| | MRSM Sultan Azlan Shah | 9 | 0 | 7 | 2 | 0 | 5 | -5 | 7 |
 
 ### Day 4 knockout
 
