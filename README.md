@@ -13,6 +13,7 @@
   - [Round robin standings](#round-robin-standings)
   - [Day 4 knockout](#day-4-knockout)
   - [Final ranking](#final-ranking)
+  - [Awards](#awards)
 
 ## Rules
 
@@ -101,3 +102,14 @@ Jeli (5) ───────────────┘                       
 | 2nd | MRSM Gerik |
 | 3rd | MRSM Kuala Klawang |
 | 4th | MRSM Merbok |
+
+### Awards
+
+| Award | Team |
+|-------|------|
+| 1st place | MRSM Alor Gajah |
+| 2nd place | MRSM Gerik |
+| 3rd place | MRSM Kuala Klawang |
+| Golden Shoes | MRSM Alor Gajah |
+| Rising Star | MRSM Merbok |
+| Best Technical | MRSM Gerik |
