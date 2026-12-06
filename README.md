@@ -70,20 +70,34 @@ Seeds from the `official_scoreboard` sheet tab. MRSM Sultan Azlan Shah and MRSM 
 
 | Match | Team A | Score A | Score B | Team B | Winner |
 |-------|--------|---------|---------|--------|--------|
-| Group A semifinal 1 | MRSM Alor Gajah (Rank 1) | | | MRSM Sultan Azlan Shah (Rank 8) | |
-| Group B semifinal 1 | MRSM Gerik (Rank 2) | | | MRSM Kuantan (Rank 7) | |
-| Group A semifinal 2 | MRSM Merbok (Rank 4) | | | MRSM Jeli (Rank 5) | |
-| Group B semifinal 2 | MRSM Kuala Klawang (Rank 3) | | | MRSM Tun Abdul Razak (Rank 6) | |
-| Group A final | Winner A SF1 | | | Winner A SF2 | |
-| Group B final | Winner B SF1 | | | Winner B SF2 | |
-| 3rd place | Loser Group A final | | | Loser Group B final | |
-| Final | Winner Group A | | | Winner Group B | |
+| Group A semifinal 1 | MRSM Alor Gajah (Rank 1) | 2 | 0 | MRSM Sultan Azlan Shah (Rank 8) | MRSM Alor Gajah |
+| Group B semifinal 1 | MRSM Gerik (Rank 2) | 0 | 0 | MRSM Kuantan (Rank 7) | MRSM Gerik (penalties 2-1) |
+| Group A semifinal 2 | MRSM Merbok (Rank 4) | 0 | 0 | MRSM Jeli (Rank 5) | MRSM Merbok (penalties 1-0) |
+| Group B semifinal 2 | MRSM Kuala Klawang (Rank 3) | 1 | 0 | MRSM Tun Abdul Razak (Rank 6) | MRSM Kuala Klawang |
+| Group A final | MRSM Alor Gajah | 1 | 0 | MRSM Merbok | MRSM Alor Gajah |
+| Group B final | MRSM Gerik | 0 | 0 | MRSM Kuala Klawang | MRSM Gerik (penalties 1-0) |
+| 3rd place | MRSM Merbok | 0 | 0 | MRSM Kuala Klawang | MRSM Kuala Klawang (penalties 1-0) |
+| Final | MRSM Alor Gajah | 0 | 0 | MRSM Gerik | MRSM Alor Gajah (penalties 1-0) |
+
+Bracket. Number in brackets is the round robin seed. Scores are after normal time; the winner of a draw is decided by penalties (shown in the Winner column).
+
+```
+GROUP A                                                          DAY 4 KNOCKOUT                                                         GROUP B
+
+Alor Gajah (1) ─────────┐                                                                                             ┌────────────── Gerik (2)
+                        ├───Alor Gajah──┐                                                             ┌─────Gerik─────┤
+Sultan Azlan Shah (8) ──┘               │                     Champion: Alor Gajah                    │               └──────────── Kuantan (7)
+                                        ├───Alor Gajah─────────────[ FINAL ]────────────────Gerik─────┤
+Merbok (4) ─────────────┐               │                                                             │               ┌────── Kuala Klawang (3)
+                        ├─────Merbok────┘                          3RD PLACE                          └─Kuala Klawang─┤
+Jeli (5) ───────────────┘                                    Winner: Kuala Klawang                                    └──── Tun Abdul Razak (6)
+```
 
 ### Final ranking
 
 | Place | Team |
 |-------|------|
-| 1st | |
-| 2nd | |
-| 3rd | |
-| 4th | |
+| 1st | MRSM Alor Gajah |
+| 2nd | MRSM Gerik |
+| 3rd | MRSM Kuala Klawang |
+| 4th | MRSM Merbok |
