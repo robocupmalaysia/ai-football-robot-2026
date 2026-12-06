@@ -77,10 +77,10 @@ Seeds from the `official_scoreboard` sheet tab. MRSM Sultan Azlan Shah and MRSM 
 | Group B semifinal 2 | MRSM Kuala Klawang (Rank 3) | 1 | 0 | MRSM Tun Abdul Razak (Rank 6) | MRSM Kuala Klawang |
 | Group A final | MRSM Alor Gajah | 1 | 0 | MRSM Merbok | MRSM Alor Gajah |
 | Group B final | MRSM Gerik | 0 | 0 | MRSM Kuala Klawang | MRSM Gerik (penalties 1-0) |
-| 3rd place | MRSM Merbok | 0 | 0 | MRSM Kuala Klawang | MRSM Kuala Klawang (penalties 1-0) |
-| Final | MRSM Alor Gajah | 0 | 0 | MRSM Gerik | MRSM Alor Gajah (penalties 1-0) |
+| 3rd place | MRSM Merbok | 0 | 0 | MRSM Kuala Klawang | MRSM Kuala Klawang (golden goal) |
+| Final | MRSM Alor Gajah | 0 | 0 | MRSM Gerik | MRSM Alor Gajah (golden goal) |
 
-Bracket. Number in brackets is the round robin seed. Scores are after normal time; the winner of a draw is decided by penalties (shown in the Winner column).
+Bracket. Number in brackets is the round robin seed. Scores are after normal time; a drawn match is decided by penalties, or by a golden goal in the 3rd place match and the final (shown in the Winner column).
 
 ```
 GROUP A                                                          DAY 4 KNOCKOUT                                                         GROUP B
