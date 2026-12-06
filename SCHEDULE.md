@@ -108,10 +108,12 @@ Top 8 teams from the round robin are seeded by round robin rank and split into 2
 
 | Group A | Group B |
 |---------|---------|
-| Rank 1 | Rank 2 |
-| Rank 4 | Rank 3 |
-| Rank 5 | Rank 6 |
-| Rank 8 | Rank 7 |
+| Rank 1: MRSM Alor Gajah | Rank 2: MRSM Gerik |
+| Rank 4: MRSM Merbok | Rank 3: MRSM Kuala Klawang |
+| Rank 5: MRSM Jeli | Rank 6: MRSM Tun Abdul Razak |
+| Rank 8: MRSM Sultan Azlan Shah | Rank 7: MRSM Kuantan |
+
+MRSM Sultan Azlan Shah and MRSM Kuantan were tied on rank 7 in the official scoreboard. A random draw gave rank 7 to MRSM Kuantan and rank 8 to MRSM Sultan Azlan Shah.
 
 - **Group knockout:** single elimination inside each group. 2 semifinals, then the group final. Group A: Rank 1 plays Rank 8, Rank 4 plays Rank 5. Group B: Rank 2 plays Rank 7, Rank 3 plays Rank 6. A team that loses its group semifinal is out.
 - **Final:** the 2 group winners play for 1st and 2nd place.
@@ -125,9 +127,9 @@ Top 8 teams from the round robin are seeded by round robin rank and split into 2
 | Slot | Setup (3 min) | Match (5 min) | Field 1 | Field 2 |
 |------|---------------|---------------|---------|---------|
 | - | | 15:10 - 15:30 | **Ranking and system check** | |
-| 1 | 15:30 - 15:33 | 15:33 - 15:38 | Group A semifinal 1: Rank 1 v Rank 8 | Group A semifinal 2: Rank 4 v Rank 5 |
+| 1 | 15:30 - 15:33 | 15:33 - 15:38 | Group A semifinal 1: MRSM Alor Gajah v MRSM Sultan Azlan Shah | Group A semifinal 2: MRSM Merbok v MRSM Jeli |
 | - | | 15:38 - 15:48 | Break (no match) | |
-| 2 | 15:48 - 15:51 | 15:51 - 15:56 | Group B semifinal 1: Rank 2 v Rank 7 | Group B semifinal 2: Rank 3 v Rank 6 |
+| 2 | 15:48 - 15:51 | 15:51 - 15:56 | Group B semifinal 1: MRSM Gerik v MRSM Kuantan | Group B semifinal 2: MRSM Kuala Klawang v MRSM Tun Abdul Razak |
 | - | | 15:56 - 16:06 | Break (no match) | |
 | 3 | 16:06 - 16:09 | 16:09 - 16:14 | Group A final: Winner A SF1 v Winner A SF2 | Group B final: Winner B SF1 v Winner B SF2 |
 | - | | 16:14 - 16:28 | Break (no match) | |
