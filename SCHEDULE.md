@@ -90,7 +90,7 @@ Win = 3 points, draw = 1 point, loss = 0. Rank by points. Ties broken by head-to
 
 ### Start of Day 4: remaining round robin matches
 
-13 round robin matches (54 to 66) were not played on Day 3. They are played first on Day 4, starting at 14:00, in the original order, so no team plays in two consecutive slots. Matches from 14:00, finish 15:10. Field 1 matches moved up one slot, so Field 1 is used in R1 to R6 and Field 2 in R1 to R7. The knockout below starts after a 20-minute ranking check, 15:10 - 15:30. Seeding is final only after all 66 round robin matches are scored and ties are settled.
+13 round robin matches (54 to 66) were not played on Day 3. They are played first on Day 4, starting at 14:00, in the original order, so no team plays in two consecutive slots. Matches from 14:00, finish 15:10. Field 1 matches moved up one slot, so Field 1 is used in R1 to R6 and Field 2 in R1 to R7. The knockout below starts after a 35-minute ranking check, 15:10 - 15:45. Seeding is final only after all 66 round robin matches are scored and ties are settled.
 
 | Slot | Setup (5 min) | Match (5 min) | Field 1 | Field 2 |
 |------|---------------|---------------|---------|---------|
@@ -102,7 +102,7 @@ Win = 3 points, draw = 1 point, loss = 0. Rank by points. Ties broken by head-to
 | R6 | 14:50 - 14:55 | 14:55 - 15:00 | MRSM Kuala Klawang v MRSM Parit | MRSM Jeli v MRSM Tun Abdul Razak |
 | R7 | 15:00 - 15:05 | 15:05 - 15:10 | - | MRSM Merbok v MRSM Gerik |
 
-### Afterwards: knockout from 15:30
+### Afterwards: knockout from 15:45
 
 Top 8 teams from the round robin are seeded by round robin rank and split into 2 groups of 4:
 
@@ -119,18 +119,18 @@ MRSM Sultan Azlan Shah and MRSM Kuantan were tied on rank 7 in the official scor
 - **Final:** the 2 group winners play for 1st and 2nd place.
 - **3rd place match:** the 2 group final losers play for 3rd and 4th place.
 - A drawn match goes to a penalty shootout.
-- Each slot = 3 min setup + 5 min match = 8 min. Ranking and system check 15:10 - 15:30, matches from 15:30, finish 16:34.
+- Each slot = 3 min setup + 5 min match = 8 min. Ranking and system check 15:10 - 15:45, matches from 15:45, finish 16:49.
 - The two semifinal slots run back to back with no break. There is a 10-minute break after the semifinals, before the group finals, so the Group B semifinal winners do not play back-to-back.
 - Both fields are used for the group semifinals and group finals. The 3rd place match and the final are played one at a time on Field 1.
 - No team plays back-to-back: there is at least one 10-minute break between a team's matches.
 
 | Slot | Setup (3 min) | Match (5 min) | Field 1 | Field 2 |
 |------|---------------|---------------|---------|---------|
-| - | | 15:10 - 15:30 | **Ranking and system check** | |
-| 1 | 15:30 - 15:33 | 15:33 - 15:38 | Group A semifinal 1: MRSM Alor Gajah v MRSM Sultan Azlan Shah | Group A semifinal 2: MRSM Merbok v MRSM Jeli |
-| 2 | 15:38 - 15:41 | 15:41 - 15:46 | Group B semifinal 1: MRSM Gerik v MRSM Kuantan | Group B semifinal 2: MRSM Kuala Klawang v MRSM Tun Abdul Razak |
-| - | | 15:46 - 15:56 | Break (no match) | |
-| 3 | 15:56 - 15:59 | 15:59 - 16:04 | Group A final: Winner A SF1 v Winner A SF2 | Group B final: Winner B SF1 v Winner B SF2 |
-| - | | 16:04 - 16:18 | Break (no match) | |
-| 4 | 16:18 - 16:21 | 16:21 - 16:26 | **3rd place**: Loser Group A final v Loser Group B final | - |
-| 5 | 16:26 - 16:29 | 16:29 - 16:34 | **Final**: Winner Group A v Winner Group B | - |
+| - | | 15:10 - 15:45 | **Ranking and system check** | |
+| 1 | 15:45 - 15:48 | 15:48 - 15:53 | Group A semifinal 1: MRSM Alor Gajah v MRSM Sultan Azlan Shah | Group A semifinal 2: MRSM Merbok v MRSM Jeli |
+| 2 | 15:53 - 15:56 | 15:56 - 16:01 | Group B semifinal 1: MRSM Gerik v MRSM Kuantan | Group B semifinal 2: MRSM Kuala Klawang v MRSM Tun Abdul Razak |
+| - | | 16:01 - 16:11 | Break (no match) | |
+| 3 | 16:11 - 16:14 | 16:14 - 16:19 | Group A final: Winner A SF1 v Winner A SF2 | Group B final: Winner B SF1 v Winner B SF2 |
+| - | | 16:19 - 16:33 | Break (no match) | |
+| 4 | 16:33 - 16:36 | 16:36 - 16:41 | **3rd place**: Loser Group A final v Loser Group B final | - |
+| 5 | 16:41 - 16:44 | 16:44 - 16:49 | **Final**: Winner Group A v Winner Group B | - |
