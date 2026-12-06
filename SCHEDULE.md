@@ -119,8 +119,8 @@ MRSM Sultan Azlan Shah and MRSM Kuantan were tied on rank 7 in the official scor
 - **Final:** the 2 group winners play for 1st and 2nd place.
 - **3rd place match:** the 2 group final losers play for 3rd and 4th place.
 - A drawn match goes to a penalty shootout.
-- Each slot = 3 min setup + 5 min match = 8 min. Ranking and system check 15:10 - 15:30, matches from 15:30, finish 16:44.
-- There is a 10-minute break after each semifinal slot.
+- Each slot = 3 min setup + 5 min match = 8 min. Ranking and system check 15:10 - 15:30, matches from 15:30, finish 16:34.
+- The two semifinal slots run back to back with no break. There is a 10-minute break after the semifinals, before the group finals, so the Group B semifinal winners do not play back-to-back.
 - Both fields are used for the group semifinals and group finals. The 3rd place match and the final are played one at a time on Field 1.
 - No team plays back-to-back: there is at least one 10-minute break between a team's matches.
 
@@ -128,10 +128,9 @@ MRSM Sultan Azlan Shah and MRSM Kuantan were tied on rank 7 in the official scor
 |------|---------------|---------------|---------|---------|
 | - | | 15:10 - 15:30 | **Ranking and system check** | |
 | 1 | 15:30 - 15:33 | 15:33 - 15:38 | Group A semifinal 1: MRSM Alor Gajah v MRSM Sultan Azlan Shah | Group A semifinal 2: MRSM Merbok v MRSM Jeli |
-| - | | 15:38 - 15:48 | Break (no match) | |
-| 2 | 15:48 - 15:51 | 15:51 - 15:56 | Group B semifinal 1: MRSM Gerik v MRSM Kuantan | Group B semifinal 2: MRSM Kuala Klawang v MRSM Tun Abdul Razak |
-| - | | 15:56 - 16:06 | Break (no match) | |
-| 3 | 16:06 - 16:09 | 16:09 - 16:14 | Group A final: Winner A SF1 v Winner A SF2 | Group B final: Winner B SF1 v Winner B SF2 |
-| - | | 16:14 - 16:28 | Break (no match) | |
-| 4 | 16:28 - 16:31 | 16:31 - 16:36 | **3rd place**: Loser Group A final v Loser Group B final | - |
-| 5 | 16:36 - 16:39 | 16:39 - 16:44 | **Final**: Winner Group A v Winner Group B | - |
+| 2 | 15:38 - 15:41 | 15:41 - 15:46 | Group B semifinal 1: MRSM Gerik v MRSM Kuantan | Group B semifinal 2: MRSM Kuala Klawang v MRSM Tun Abdul Razak |
+| - | | 15:46 - 15:56 | Break (no match) | |
+| 3 | 15:56 - 15:59 | 15:59 - 16:04 | Group A final: Winner A SF1 v Winner A SF2 | Group B final: Winner B SF1 v Winner B SF2 |
+| - | | 16:04 - 16:18 | Break (no match) | |
+| 4 | 16:18 - 16:21 | 16:21 - 16:26 | **3rd place**: Loser Group A final v Loser Group B final | - |
+| 5 | 16:26 - 16:29 | 16:29 - 16:34 | **Final**: Winner Group A v Winner Group B | - |
