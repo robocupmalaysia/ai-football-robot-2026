@@ -44,7 +44,7 @@ Set up both fields, camera systems and referee computers, and get teams ready fo
 
 ## Day 3: round robin (5 Dec 2026)
 
-Round robin, 12 teams: every team plays every other team once = 66 matches, all on Day 3. Day 3 can run until 21:00. Two fields play in parallel. Each slot = 5 min setup + 5 min match = 10 min, up to 2 matches per slot (33 slots, both fields used in every slot). System setup 10:00 - 13:00, matches from 13:00, 30-minute break 15:40 - 16:10 after slot 16 (each team has played 5 or 6 matches), planned finish 19:00. Each team plays 11 matches. No team plays in two consecutive slots (at least one slot of rest between its matches). Side (first or second team in a match) is not balanced.
+Round robin, 12 teams: every team plays every other team once = 66 matches. 53 were played on Day 3, the other 13 moved to Day 4. Two fields play in parallel. Each slot = 5 min setup + 5 min match = 10 min, up to 2 matches per slot (27 slots played on Day 3). System setup 10:00 - 13:00, matches from 13:00, 30-minute break 15:40 - 16:10 after slot 16 (each team has played 5 or 6 matches). Day 3 finished at 18:00 after slot 27. Each team plays 11 matches. No team plays in two consecutive slots (at least one slot of rest between its matches). Side (first or second team in a match) is not balanced.
 
 | Slot | Setup (5 min) | Match (5 min) | Field 1 | Field 2 |
 |------|---------------|---------------|---------|---------|
@@ -77,12 +77,6 @@ Round robin, 12 teams: every team plays every other team once = 66 matches, all 
 | 25 | 17:30 - 17:35 | 17:35 - 17:40 | MRSM Betong v MRSM Parit | MRSM Alor Gajah v MRSM Kuantan |
 | 26 | 17:40 - 17:45 | 17:45 - 17:50 | MRSM Merbok v MRSM Gemencheh | MRSM Sultan Azlan Shah v MRSM Jeli |
 | 27 | 17:50 - 17:55 | 17:55 - 18:00 | MRSM Betong v MRSM Tun Abdul Razak | - |
-| 28 | 18:00 - 18:05 | 18:05 - 18:10 | - | - |
-| 29 | 18:10 - 18:15 | 18:15 - 18:20 | - | - |
-| 30 | 18:20 - 18:25 | 18:25 - 18:30 | - | - |
-| 31 | 18:30 - 18:35 | 18:35 - 18:40 | - | - |
-| 32 | 18:40 - 18:45 | 18:45 - 18:50 | - | - |
-| 33 | 18:50 - 18:55 | 18:55 - 19:00 | - | - |
 
 > Note: official match length is 2 x 5 min halves + 5 min break (15 min). A 5-minute match is shorter than that, so it fits only a shortened format.
 
